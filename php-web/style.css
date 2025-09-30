@@ -1,0 +1,39 @@
+body {
+  background-color: #f8d3e0; /* Warna latar belakang yang lembut */
+}
+.login-container {
+  max-width: 400px;
+  margin: 100px auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+h2 {
+  color: #d5006d; /* Warna pink cerah */
+  text-align: center;
+  margin-bottom: 20px;
+}
+.btn-custom {
+  background-color: #d5006d; /* Warna tombol */
+  color: white;
+}
+.btn-custom:hover {
+  background-color: #a0004d; /* Warna tombol saat hover */
+}
+
+input.form-control:focus {
+  border-color: #d5006d;
+  box-shadow: 0 0 5px rgba(213, 0, 109, 0.5);
+  transition: all 0.3s ease-in-out;
+}
+
+.nav-link.active {
+  color: #ff6600 !important; /* warna oranye misalnya */
+  font-weight: bold;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  transition: 0.3s;
+}
